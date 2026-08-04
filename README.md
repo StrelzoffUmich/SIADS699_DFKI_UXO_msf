@@ -1,6 +1,6 @@
 # UXO_DFKI- UNCERTAINTY GATED MULTISENSOR FUSION FOR UNDERWATER OBJECTS
 
-This is a repository produced as part of the SIADS 696 Capstone for a project to produce convolutional neural network detector heads capable of absorbing multiple input sources, experimenting with publicly available data, and benchmarking different methods of fusion.
+This is a repository produced as part of the SIADS 699 Capstone for a project to produce convolutional neural network detector heads capable of absorbing multiple input sources, experimenting with publicly available data, and benchmarking different methods of fusion.
 
 To be done and committed to this repository :
 
