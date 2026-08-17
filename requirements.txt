@@ -1,0 +1,23 @@
+# DFKI-UXO capstone — runtime dependencies.
+# Only the third-party packages the two notebooks import. Everything else used
+# (os, json, csv, glob, math, time, random, subprocess, dataclasses) is in the
+# Python standard library.
+#
+#   UGM_UXO_Training_final.ipynb   trains, evaluates, and writes results/<run>/
+#   UGM_UXO_Analysis_final.ipynb   reads results/<run>/ and emits tables + figures
+#
+# On Colab, torch is pre-installed by the runtime; only py7zr and PyYAML need
+# installing. The reported run used torch 2.11.0+cu128 on a Colab GPU. torch is
+# left unpinned below so a CPU or CUDA build can be chosen to suit the machine.
+
+numpy>=1.26
+pandas>=2.0
+matplotlib>=3.7
+scipy>=1.11
+Pillow>=10.0
+PyYAML>=6.0
+py7zr>=0.21
+tabulate>=0.9          # pandas .to_markdown() in the analysis notebook
+
+# torch: required to train or to reload checkpoints. Colab provides it.
+# torch>=2.2

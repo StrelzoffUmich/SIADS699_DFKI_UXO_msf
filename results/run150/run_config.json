@@ -1,0 +1,81 @@
+{
+  "data_root": "/content/drive/MyDrive/finalPass",
+  "data_7z": "",
+  "calib_7z": "",
+  "extracted_root": "/content/uxo_data",
+  "sessions_dir": "",
+  "calib_dir": "",
+  "mount_drive": true,
+  "img": 256,
+  "width": 16,
+  "classes": [
+    "100lbs",
+    "mortar_shell",
+    "incendiary"
+  ],
+  "class_agnostic": true,
+  "archs": [
+    "optical_only",
+    "sonar_only",
+    "stack",
+    "avg",
+    "uncertainty_gate"
+  ],
+  "decision_modes": [
+    "wbf"
+  ],
+  "sonar_axis": true,
+  "sonar_source": "aris_raw",
+  "floor_subtract": true,
+  "sonar_box_range_m": 0.35,
+  "sonar_box_beam_frac": 0.3,
+  "fan_deg": 30.0,
+  "lambda_sonar": 1.0,
+  "range_tol_m": 0.02,
+  "calib_max_err_px": 250.0,
+  "box_w": 5.0,
+  "s_clamp": 3.0,
+  "epochs": 20,
+  "batch": 16,
+  "lr": 0.002,
+  "weight_decay": 0.0005,
+  "seeds": [
+    0
+  ],
+  "workers": 2,
+  "folds": 5,
+  "max_frames_per_session": 150,
+  "severities": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "degrade_modality": "optical",
+  "save_ckpts": true,
+  "local_results": "/content/results",
+  "drive_results": "/content/drive/MyDrive/UXO/results",
+  "run_tag": "run150",
+  "run": "run150",
+  "NC": 1,
+  "GRID": 8,
+  "decode_topk": 10,
+  "nms_iou": 0.5,
+  "torch": "2.11.0+cu128",
+  "device": "cuda",
+  "sessions": [
+    "2023-09-20_180722",
+    "2023-09-21_100927",
+    "2023-09-21_105856",
+    "2023-09-21_123500",
+    "2023-09-21_124735"
+  ],
+  "total_frames": 750,
+  "have_sonar": true,
+  "started_utc": "2026-08-15T19:04:36Z",
+  "cv_mode": "leave-one-session-out",
+  "n_folds": 5,
+  "n_rows": 150,
+  "finished_utc": "2026-08-15T19:04:41Z"
+}
